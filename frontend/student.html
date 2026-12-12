@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Student Registration</h1>
+        <p>Let's personalize your learning experience</p>
+    </header>
+
+    <main class="container">
+
+        <section class="welcome-card">
+
+            <h2>Enter Your Details</h2>
+
+            <form id="studentForm">
+
+                <label for="studentName">Student Name</label>
+                <input type="text" id="studentName"
+                       placeholder="Enter your full name" required>
+
+                <label for="studentId">Student ID</label>
+                <input type="text" id="studentId"
+                       placeholder="Enter your student ID" required>
+
+                <label for="semester">Semester</label>
+                <select id="semester" required>
+                    <option value="">Select your semester</option>
+                    <option value="1">Semester 1</option>
+                    <option value="2">Semester 2</option>
+                    <option value="3">Semester 3</option>
+                    <option value="4">Semester 4</option>
+                    <option value="5">Semester 5</option>
+                    <option value="6">Semester 6</option>
+                    <option value="7">Semester 7</option>
+                    <option value="8">Semester 8</option>
+                </select>
+
+                <label for="subject">Choose Subject</label>
+                <select id="subject" required>
+                    <option value="">Select a subject</option>
+                    <option value="Python">Python</option>
+                    <option value="Mathematics">Mathematics</option>
+                    <option value="Computer Networks">Computer Networks</option>
+                    <option value="Database Management">Database Management</option>
+                </select>
+
+                <button type="submit">Continue to Quiz</button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <script src="student.js"></script>
+</body>
+</html>

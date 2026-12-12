@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personalized Recommendations</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>AI Adaptive Learning System</h1>
+        <p>Your Personalized Learning Recommendations</p>
+    </header>
+
+    <main class="container">
+        <section class="card">
+            <h2 id="recommendationTitle">Learning Recommendations</h2>
+            <p id="studentMessage">Here are your personalized suggestions.</p>
+
+            <div id="recommendationContainer"></div>
+
+<hr>
+
+<h2>AI-Based Future Performance Prediction</h2>
+
+<p>Enter your academic details to predict your future performance.</p>
+
+<form id="predictionForm">
+
+    <label>Daily Study Hours</label>
+    <input type="number" id="studyHours"
+           min="0" max="24" step="0.5"
+           placeholder="Example: 5" required>
+
+    <label>Attendance Percentage</label>
+    <input type="number" id="attendance"
+           min="0" max="100"
+           placeholder="Example: 85" required>
+
+    <label>Previous Exam Score</label>
+    <input type="number" id="previousScore"
+           min="0" max="100"
+           placeholder="Example: 70" required>
+
+    <label>Current Quiz Score</label>
+    <input type="number" id="currentQuizScore"
+           min="0" max="100"
+           placeholder="Example: 80" required>
+
+    <button type="submit">Predict My Performance</button>
+
+</form>
+
+<div id="predictionResult"></div>
+
+
+            <button onclick="window.location.href='/'">
+                Back to Home
+            </button>
+        </section>
+    </main>
+
+    <script src="recommendations.js"></script>
+</body>
+</html>

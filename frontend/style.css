@@ -1,0 +1,422 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f3f5fc;
+    color: #252b45;
+}
+
+header {
+    background: linear-gradient(135deg, #4338ca, #6366f1);
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 16px;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 40px auto;
+}
+
+.welcome-card {
+    background-color: white;
+    padding: 45px 25px;
+    text-align: center;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.welcome-card h2 {
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.welcome-card p {
+    font-size: 16px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+button {
+    background-color: #4f46e5;
+    color: white;
+    border: none;
+    padding: 13px 28px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #3730a3;
+}
+
+.features {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.feature-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+.feature-card h3 {
+    color: #4f46e5;
+    margin-bottom: 12px;
+}
+
+.feature-card p {
+    line-height: 1.6;
+}
+
+@media (max-width: 700px) {
+    .features {
+        grid-template-columns: 1fr;
+    }
+
+    header h1 {
+        font-size: 25px;
+    }
+}
+
+/* Student Registration Form Alignment */
+
+#studentForm {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 500px;
+    margin: 25px auto;
+}
+
+#studentForm label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+#studentForm input,
+#studentForm select {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+    box-sizing: border-box;
+}
+
+#studentForm button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    background-color: #4f46e5;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+
+/* ===== Improved Page Alignment ===== */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5f7fb;
+    color: #333;
+    line-height: 1.6;
+}
+
+header {
+    text-align: center;
+    padding: 30px 20px;
+}
+
+header h1 {
+    margin: 0 0 8px;
+}
+
+header p {
+    margin: 0;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 35px auto;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 14px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.07);
+    margin-bottom: 25px;
+}
+
+/* Forms */
+
+#studentForm,
+#predictionForm {
+    width: 100%;
+    max-width: 520px;
+    margin: 25px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#studentForm label,
+#predictionForm label {
+    font-weight: 600;
+    margin-top: 8px;
+}
+
+#studentForm input,
+#studentForm select,
+#predictionForm input,
+#predictionForm select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #d1d5db;
+    border-radius: 7px;
+    font-size: 15px;
+    background: #fff;
+}
+
+#studentForm input:focus,
+#studentForm select:focus,
+#predictionForm input:focus {
+    outline: none;
+    border-color: #4f46e5;
+    box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.12);
+}
+
+/* Buttons */
+
+button {
+    padding: 12px 22px;
+    border: none;
+    border-radius: 7px;
+    background: #4f46e5;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+button:hover {
+    background: #3730a3;
+}
+
+/* Dashboard cards */
+
+#recommendationContainer {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 20px;
+    margin: 25px 0;
+}
+
+.feature-card {
+    background: #fff;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    padding: 22px;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.feature-card h2,
+.feature-card h3 {
+    margin-top: 0;
+}
+
+progress {
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* Prediction section */
+
+#predictionResult {
+    max-width: 520px;
+    margin: 25px auto;
+    padding: 20px;
+    text-align: center;
+    background: #f0f4ff;
+    border-radius: 10px;
+}
+
+/* Responsive layout */
+
+@media (max-width: 600px) {
+    .container {
+        width: 94%;
+    }
+
+    .card {
+        padding: 18px;
+    }
+
+    header {
+        padding: 22px 12px;
+    }
+}
+
+
+/* Prediction form alignment */
+
+#predictionForm {
+    max-width: 550px;
+    margin: 30px auto;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+}
+
+#predictionForm label {
+    display: block;
+    text-align: left;
+    font-weight: 600;
+    margin: 8px 0 0;
+}
+
+#predictionForm input {
+    width: 100%;
+    height: 46px;
+    padding: 12px 14px;
+}
+
+#predictionForm button {
+    width: 100%;
+    margin-top: 18px;
+}
+
+#predictionResult {
+    max-width: 550px;
+    margin: 30px auto;
+    padding: 25px;
+    text-align: center;
+    border-radius: 12px;
+    background: #f0f4ff;
+}
+
+#predictionResult h2 {
+    margin-top: 0;
+}
+
+#predictionResult h3 {
+    color: #4f46e5;
+}
+
+
+/* ===== Professional Dashboard Cards ===== */
+
+#recommendationContainer {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 22px;
+    margin-top: 25px;
+}
+
+.feature-card {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 14px;
+    padding: 25px;
+    margin: 0;
+    text-align: left;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.09);
+}
+
+.feature-card h2,
+.feature-card h3 {
+    color: #312e81;
+    margin-top: 0;
+}
+
+.feature-card h1 {
+    color: #4f46e5;
+    font-size: 38px;
+    margin: 12px 0;
+}
+
+.feature-card p {
+    color: #555;
+    line-height: 1.6;
+}
+
+#recommendationContainer progress {
+    width: 100%;
+    height: 12px;
+    border-radius: 10px;
+    accent-color: #4f46e5;
+    margin: 8px 0;
+}
+
+#recommendationTitle {
+    color: #312e81;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+#studentMessage {
+    text-align: center;
+    color: #666;
+    margin-bottom: 25px;
+}
+
+/* Overall Performance Card */
+
+.overall-card {
+    grid-column: 1 / -1;
+    text-align: center;
+    background: #ffffff;
+    border: 2px solid #e0e7ff;
+    padding: 30px;
+    border-radius: 16px;
+}
+
+.overall-card h1 {
+    font-size: 48px;
+    color: #4f46e5;
+    margin: 12px 0;
+}
+
+.overall-card h2 {
+    color: #312e81;
+}
